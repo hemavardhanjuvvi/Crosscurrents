@@ -23,8 +23,8 @@ These are my projects in mechanical engineering, biology and computing. Each one
 
 <table>
 <tr>
-<td width="46%"><a href="https://github.com/hemu171/BrazeCore"><img src="img/brazecore.png" alt="BrazeCore: a compact plate-fin heat exchanger in SOLIDWORKS"></a></td>
-<td><b>Can 5 kW leave through a box 9 cm deep?</b><br><br>A plate-fin heat exchanger, from problem statement through thermal sizing and strength checks to a full SOLIDWORKS assembly and seven drawings. Calculated, not built.<br><br><a href="https://github.com/hemu171/BrazeCore"><b>See the design</b></a></td>
+<td width="46%"><a href="https://hemu171.github.io/BrazeCore/"><img src="img/brazecore.png" alt="BrazeCore: a compact plate-fin heat exchanger in SOLIDWORKS"></a></td>
+<td><b>Can 5 kW leave through a box 9 cm deep?</b><br><br>A plate-fin heat exchanger, from problem statement through thermal sizing and strength checks to a full SOLIDWORKS assembly and seven drawings. Calculated, not built.<br><br><a href="https://hemu171.github.io/BrazeCore/"><b>Take it apart</b></a> · <a href="https://github.com/hemu171/BrazeCore">Code and CAD</a></td>
 </tr>
 <tr>
 <td><a href="https://hemu171.github.io/SteamDrop/"><img src="img/steamdrop.png" alt="SteamDrop: water drops of many sizes on a cold wall"></a></td>
