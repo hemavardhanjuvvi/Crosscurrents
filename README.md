@@ -53,6 +53,7 @@ These are my projects in mechanical engineering, biology and computing. Each one
 
 | Project | What I fixed |
 |---|---|
+| [AeroSandbox #202](https://github.com/peterdsharpe/AeroSandbox/pull/202) | Corrected the wing leading edge mass estimate for human-powered aircraft |
 | [TESPy #1173](https://github.com/oemof/tespy/pull/1173) | Corrected the friction factor equations in the docs |
 | [svMultiPhysics #898](https://github.com/SimVascular/svMultiPhysics/pull/898) | The tool that compares solver histories no longer accepts malformed rows |
 | [gym-pybullet-drones #338](https://github.com/learnsyslab/gym-pybullet-drones/pull/338) | Removed a plotting option that changed logged motor data |
