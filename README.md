@@ -17,6 +17,27 @@ These are my projects in mechanical engineering, biology and computing. Each one
 <td><a href="https://hemavardhanjuvvi.github.io/PlateTwin/"><img src="img/platetwin.png" alt="PlateTwin: a plate map with the error growing from left to right"></a></td>
 <td><b>How wrong is a perfect-looking plate?</b><br><br>Runs a pipetting robot's own protocol on thousands of slightly different plates. Using a different channel for each dilution step cuts the last well's error from 8.1 % to 3.3 %. A dye test of your own robot sets the error model.<br><br><a href="https://hemavardhanjuvvi.github.io/PlateTwin/"><b>Pipette a plate</b></a> · <a href="https://github.com/hemavardhanjuvvi/PlateTwin">Code</a></td>
 </tr>
+<tr>
+<td><a href="https://github.com/hemavardhanjuvvi/probemux"><img src="img/probemux.png" alt="ProbeMux: capture against probe length, for a matched and a mismatched target"></a></td>
+<td><b>Why can't a long probe tell two microRNAs apart?</b><br><br>In this model a full-length probe captures a close relative as completely as its target. Only probes of about 11 to 13 bases separate them. The model does not reproduce published PNA sensor data, and the README shows where it breaks.<br><br><a href="https://github.com/hemavardhanjuvvi/probemux"><b>Code</b></a></td>
+</tr>
+</table>
+
+## Road and air
+
+<table>
+<tr>
+<td width="46%"><a href="https://hemavardhan.itch.io/grand-traffic-auto-bengaluru"><img src="img/navigator.png" alt="Unmarked Road Navigator: a car driving itself along MG Road in Bengaluru"></a></td>
+<td><b>Can a car drive where there are no lanes?</b><br><br>It looks for free space and weighs several guesses about what each auto, cow or person will do next. On 200 simulated roads that gave 6 close calls against 18 for a planner with one guess, but it drove slower. Also a 3D game on real Bengaluru streets. Simulation and recorded video only.<br><br><a href="https://hemavardhan.itch.io/grand-traffic-auto-bengaluru"><b>Play it</b></a> · <a href="https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/game/">Lighter version</a> · <a href="https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru">Code</a></td>
+</tr>
+<tr>
+<td><a href="https://hemavardhanjuvvi.github.io/f16-class-larger-wing/portfolio/"><img src="img/f16-wing.png" alt="An F-16-class jet with a larger wing, modelled in SOLIDWORKS"></a></td>
+<td><b>What does a 25% larger wing buy a jet?</b><br><br>About 4% faster sustained turns and 6% more range, for 7% more empty weight. Below Mach 1 the autopilot cuts peak wing bending in a standard gust by 15 to 19%. Flight simulation, CFD, structure and SOLIDWORKS CAD from public data. An unarmed design study, not cleared to build or fly.<br><br><a href="https://hemavardhanjuvvi.github.io/f16-class-larger-wing/portfolio/"><b>See the results</b></a> · <a href="https://github.com/hemavardhanjuvvi/f16-class-larger-wing">Code and CAD</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/hemavardhanjuvvi/Apex-V6"><img src="img/apex-v6.png" alt="Apex-V6: a turbocharged V6 engine modelled in SOLIDWORKS"></a></td>
+<td><b>Does the crank really turn?</b><br><br>A 1.6 L turbocharged V6 in SOLIDWORKS, 82 components. Turn the flywheel and the pistons and camshafts follow.<br><br><a href="https://github.com/hemavardhanjuvvi/Apex-V6"><b>See it move, with CAD files</b></a></td>
+</tr>
 </table>
 
 ## Heat and cold
@@ -53,6 +74,7 @@ These are my projects in mechanical engineering, biology and computing. Each one
 
 | Project | What I fixed |
 |---|---|
+| [pyomeca #150](https://github.com/pyomeca/pyomeca/pull/150) | The yxz and zyzz joint angle sequences now give correct angles, and unsupported ones raise an error |
 | [AeroSandbox #202](https://github.com/peterdsharpe/AeroSandbox/pull/202) | Corrected the wing leading edge mass estimate for human-powered aircraft |
 | [TESPy #1173](https://github.com/oemof/tespy/pull/1173) | Corrected the friction factor equations in the docs |
 | [svMultiPhysics #898](https://github.com/SimVascular/svMultiPhysics/pull/898) | The tool that compares solver histories no longer accepts malformed rows |
